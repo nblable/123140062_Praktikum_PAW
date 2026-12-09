@@ -1,0 +1,25 @@
+=== GET /items (awal, 10 item) ===
+HTTP 200
+[{"judul":"LDOP Arithmetic HMIF ITERA","kategori_id":1,"tanggal":"2026-10-24","lokasi":"Embung","penyelenggara":"Divisi Kaderisasi","id":1,"kategori":"Kaderisasi"},{"judul":"Musyawarah Besar HMIF ITERA","kategori_id":2,"tanggal":"2026-09-28","lokasi":"GK2 222","penyelenggara":"DPA HMIF ITERA","id":2,"kategori":"Rapat"},{"judul":"HMIF Mengabdi","kategori_id":3,"tanggal":"2026-09-25","lokasi":"Panti Asuhan Sukarame","penyelenggara":"Divisi Sosial Masyarakat","id":3,"kategori":"Mengabdi"},{"judul":"Informatics Festival","kategori_id":4,"tanggal":"2026-10-06","lokasi":"Aula GK1","penyelenggara":"HMIF ITERA","id":4,"kategori":"Workshop"},{"judul":"CIBT Cup","kategori_id":5,"tanggal":"2026-10-10","lokasi":"Wapec","penyelenggara":"IBT","id":5,"kategori":"Kompetisi Basket"},{"judul":"Kuliah Lapangan","kategori_id":6,"tanggal":"2026-10-07","lokasi":"Yogyakarta","penyelenggara":"Informatika ITERA","id":6,"kategori":"Kunjungan Industri"},{"judul":"Bimbingan Tugas Akhir","kategori_id":7,"tanggal":"2026-10-25","lokasi":"Ruang Prodi","penyelenggara":"Pak Meida Cahyo Untoro","id":7,"kategori":"Semester Akhir"},{"judul":"Seminar Cyber Security","kategori_id":8,"tanggal":"2026-10-01","lokasi":"Aula GK2","penyelenggara":"RAVEN","id":8,"kategori":"Seminar"},{"judul":"UTS Machine Learning","kategori_id":9,"tanggal":"2026-10-21","lokasi":"GK2 123","penyelenggara":"Pak Imam Eko Wicaksono","id":9,"kategori":"UTS"},{"judul":"Lomba UI/UX","kategori_id":10,"tanggal":"2026-10-18","lokasi":"Online","penyelenggara":"Point Project","id":10,"kategori":"Kompetisi"}]
+
+=== POST /items (201) ===
+HTTP 201
+{"judul":"Uji Integrasi Database","kategori_id":8,"tanggal":"2026-12-20","lokasi":"Lab Komputer","penyelenggara":"Nabila Ramadhani Mujahidin","id":11,"kategori":"Seminar"}
+
+=== PUT /items/11 (200) ===
+HTTP 200
+{"judul":"Uji Integrasi Database (diubah)","kategori_id":8,"tanggal":"2026-12-20","lokasi":"Lab Komputer","penyelenggara":"Nabila Ramadhani Mujahidin","id":11,"kategori":"Seminar"}
+
+Jumlah item sesudah POST: 11
+=== DELETE /items/11 (204) ===
+HTTP 204
+
+Jumlah item sesudah DELETE: 10
+=== POST tidak valid (422) ===
+HTTP 422
+{"detail":[{"type":"string_too_short","loc":["body","judul"],"msg":"String should have at least 3 characters","input":"ab","ctx":{"min_length":3}},{"type":"string_too_short","loc":["body","lokasi"],"msg":"String should have at least 2 characters","input":"","ctx":{"min_length":2}},{"type":"string_too_short","loc":["body","penyelenggara"],"msg":"String should have at least 2 characters","input":"","ctx":{"min_length":2}}]}
+
+=== PUT id tidak ada (404) ===
+HTTP 404
+{"detail":"Item tidak ditemukan"}
+
