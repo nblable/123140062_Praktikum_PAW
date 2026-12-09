@@ -27,3 +27,23 @@ app.add_middleware(
 @app.get("/")
 def beranda():
     return {"pesan": "API KRS berjalan"}
+
+
+@app.get("/matkul")
+def daftar_matkul(sks: int | None = None, batas: int = BATAS_DEFAULT):
+    """Daftar mata kuliah, bisa disaring SKS dan dibatasi (bawaan 7)."""
+    hasil = [m for m in DATA if sks is None or m["sks"] == sks]
+    return hasil[:batas]
+
+
+@app.get("/matkul/{kode}")
+def detail_matkul(kode: str):
+    for m in DATA:
+        if m["kode"] == kode:
+            return m
+    raise HTTPException(status_code=404, detail="Mata kuliah tidak ditemukan")
+
+
+@app.get("/halo/{nama}")
+def halo(nama: str):
+    return {"pesan": f"Halo, {nama}"}
