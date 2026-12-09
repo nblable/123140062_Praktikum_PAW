@@ -1,0 +1,53 @@
+INSERT 0 0
+INSERT 0 0
+    nim    |            nama            |    kode    |             nama             | semester 
+-----------+----------------------------+------------+------------------------------+----------
+ 123140062 | Nabila Ramadhani Mujahidin | IF25-21012 | Basis Data                   |        3
+ 123140062 | Nabila Ramadhani Mujahidin | IF25-21020 | Jaringan Komputer            |        3
+ 123140062 | Nabila Ramadhani Mujahidin | IF25-21099 | Kerja Praktik                |        3
+ 123140062 | Nabila Ramadhani Mujahidin | IF25-22017 | Pengembangan Aplikasi Mobile |        3
+ 123140062 | Nabila Ramadhani Mujahidin | IF25-22014 | Pengembangan Aplikasi Web    |        3
+(5 rows)
+
+    kode    |             nama             | sks 
+------------+------------------------------+-----
+ IF25-21012 | Basis Data                   |   3
+ IF25-21020 | Jaringan Komputer            |   3
+ IF25-21030 | Kecerdasan Buatan            |   3
+ IF25-21031 | Pemrograman Jaringan         |   3
+ IF25-22017 | Pengembangan Aplikasi Mobile |   3
+ IF25-22014 | Pengembangan Aplikasi Web    |   3
+ IF25-21032 | Sistem Operasi               |   3
+(7 rows)
+
+    kode    |     nama      | sks 
+------------+---------------+-----
+ IF25-21099 | Kerja Praktik |   4
+(1 row)
+
+UPDATE 1
+    kode    |     nama      | sks 
+------------+---------------+-----
+ IF25-21099 | Kerja Praktik |   4
+(1 row)
+
+    nim    |         mahasiswa          |         mata_kuliah          | sks | semester 
+-----------+----------------------------+------------------------------+-----+----------
+ 123140062 | Nabila Ramadhani Mujahidin | Basis Data                   |   3 |        3
+ 123140062 | Nabila Ramadhani Mujahidin | Jaringan Komputer            |   3 |        3
+ 123140062 | Nabila Ramadhani Mujahidin | Kerja Praktik                |   4 |        3
+ 123140062 | Nabila Ramadhani Mujahidin | Pengembangan Aplikasi Mobile |   3 |        3
+ 123140062 | Nabila Ramadhani Mujahidin | Pengembangan Aplikasi Web    |   3 |        3
+ 124140101 | Rani                       | Basis Data                   |   3 |        3
+ 124140101 | Rani                       | Pengembangan Aplikasi Mobile |   3 |        3
+ 124140101 | Rani                       | Pengembangan Aplikasi Web    |   3 |        3
+ 124140102 | Bima                       | Jaringan Komputer            |   3 |        3
+ 124140102 | Bima                       | Pengembangan Aplikasi Web    |   3 |        3
+ 124150103 | Sari                       | Basis Data                   |   3 |        3
+(11 rows)
+
+    nim    |         mahasiswa          | total_sks 
+-----------+----------------------------+-----------
+ 123140062 | Nabila Ramadhani Mujahidin |        16
+(1 row)
+

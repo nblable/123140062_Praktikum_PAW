@@ -1,0 +1,28 @@
+=== Kembalikan Kerja Praktik ke 2 SKS agar demonstrasi sebelum/sesudah jelas ===
+UPDATE 1
+=== SELECT mata kuliah SKS 3 urut nama ===
+    kode    |             nama             | sks 
+------------+------------------------------+-----
+ IF25-21012 | Basis Data                   |   3
+ IF25-21020 | Jaringan Komputer            |   3
+ IF25-21030 | Kecerdasan Buatan            |   3
+ IF25-21031 | Pemrograman Jaringan         |   3
+ IF25-22017 | Pengembangan Aplikasi Mobile |   3
+ IF25-22014 | Pengembangan Aplikasi Web    |   3
+ IF25-21032 | Sistem Operasi               |   3
+(7 rows)
+
+=== SELECT sebelum UPDATE ===
+    kode    |     nama      | sks 
+------------+---------------+-----
+ IF25-21099 | Kerja Praktik |   2
+(1 row)
+
+=== UPDATE ===
+UPDATE 1
+=== SELECT sesudah UPDATE ===
+    kode    |     nama      | sks 
+------------+---------------+-----
+ IF25-21099 | Kerja Praktik |   4
+(1 row)
+

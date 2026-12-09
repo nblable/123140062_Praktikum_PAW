@@ -1,0 +1,22 @@
+=== versi PostgreSQL ===
+PostgreSQL 19.0 on x86_64-windows, compiled by msvc-19.44.35230, 64-bit
+=== daftar database ===
+krs_123140062
+uts_123140062
+=== tabel krs_123140062 ===
+               List of tables
+ Schema |      Name       | Type  |  Owner   
+--------+-----------------+-------+----------
+ public | alembic_version | table | postgres
+ public | krs             | table | postgres
+ public | mahasiswa       | table | postgres
+ public | matkul          | table | postgres
+(4 rows)
+
+=== isi tabel ===
+ mahasiswa | matkul | krs 
+-----------+--------+-----
+         4 |      8 |  11
+(1 row)
+
+=== ulang query.sql ===
