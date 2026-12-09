@@ -1,0 +1,41 @@
+.form {
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 20px 0;
+  max-width: 480px;
+}
+
+.form h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.baris {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.baris input {
+  padding: 6px 8px;
+  border: 1px solid #999999;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.baris input[aria-invalid="true"] {
+  border-color: #8c1515;
+}
+
+.galat {
+  color: #8c1515;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.aksi {
+  display: flex;
+  gap: 8px;
+}
