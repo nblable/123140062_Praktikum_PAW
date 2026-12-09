@@ -1,0 +1,14 @@
+Server PID 29508 dimatikan. Cek port:
+
+  TCP    127.0.0.1:8000         127.0.0.1:55573        TIME_WAIT       0
+  TCP    127.0.0.1:8000         127.0.0.1:56654        TIME_WAIT       0
+
+Server baru PID 23104. GET /matkul/IF25-21031:
+HTTP 200
+{"kode":"IF25-21031","nama":"Pemrograman Jaringan","sks":3,"id":8}
+Langsung dari PostgreSQL:
+ id |    kode    |         nama         | sks 
+----+------------+----------------------+-----
+  8 | IF25-21031 | Pemrograman Jaringan |   3
+(1 row)
+

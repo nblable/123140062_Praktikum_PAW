@@ -1,12 +1,25 @@
 import os
+
 from dotenv import load_dotenv
 from sqlalchemy import create_engine
-from sqlalchemy.orm import DeclarativeBase, Session
+from sqlalchemy.orm import DeclarativeBase, Session, sessionmaker
 
 load_dotenv()
-engine = create_engine(os.environ["DATABASE_URL"])
+
+DATABASE_URL = os.environ["DATABASE_URL"]
+
+engine = create_engine(DATABASE_URL, pool_pre_ping=True)
+SessionLocal = sessionmaker(bind=engine, autoflush=False, autocommit=False)
+
 
 class Base(DeclarativeBase):
     pass
 
-# TODO: fungsi get_db() yang membuka Session(engine) dan yield
+
+def get_db():
+    """Buka satu session per request dan tutup setelah request selesai."""
+    db: Session = SessionLocal()
+    try:
+        yield db
+    finally:
+        db.close()

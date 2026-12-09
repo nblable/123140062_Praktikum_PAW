@@ -1,0 +1,24 @@
+=== Sebelum: cek IF25-21030 ===
+ kode | nama 
+------+------
+(0 rows)
+
+=== Jalankan tanpa commit ===
+Ditambahkan ke session: IF25-21030 - Kecerdasan Buatan (id sementara 6)
+db.commit() SENGAJA dilewati; session akan ditutup tanpa menyimpan.
+=== Sesudah tanpa commit: cek lagi ===
+ kode | nama 
+------+------
+(0 rows)
+
+=== Jalankan dengan commit ===
+Ditambahkan ke session: IF25-21030 - Kecerdasan Buatan (id sementara 7)
+Commit berhasil. Data tersimpan permanen dengan id 7.
+=== Jalankan lagi (duplikat) ===
+IF25-21030 sudah ada di database, tidak menambah duplikat.
+=== Sesudah commit: cek database ===
+ id |    kode    |       nama        | sks 
+----+------------+-------------------+-----
+  7 | IF25-21030 | Kecerdasan Buatan |   3
+(1 row)
+

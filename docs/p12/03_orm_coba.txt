@@ -1,0 +1,5 @@
+Mata kuliah dengan SKS 3: 4
+ 3 | IF25-21012 | Basis Data | 3 SKS
+ 4 | IF25-21020 | Jaringan Komputer | 3 SKS
+ 2 | IF25-22017 | Pengembangan Aplikasi Mobile | 3 SKS
+ 1 | IF25-22014 | Pengembangan Aplikasi Web | 3 SKS

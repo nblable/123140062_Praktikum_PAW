@@ -1,0 +1,28 @@
+=== GET /matkul ===
+HTTP 200
+[{"kode":"IF25-22014","nama":"Pengembangan Aplikasi Web","sks":3,"id":1},{"kode":"IF25-22017","nama":"Pengembangan Aplikasi Mobile","sks":3,"id":2},{"kode":"IF25-21012","nama":"Basis Data","sks":3,"id":3},{"kode":"IF25-21020","nama":"Jaringan Komputer","sks":3,"id":4},{"kode":"IF25-21099","nama":"Kerja Praktik","sks":4,"id":5},{"kode":"IF25-21030","nama":"Kecerdasan Buatan","sks":3,"id":7}]
+
+=== GET /matkul?sks=3 ===
+HTTP 200
+[{"kode":"IF25-22014","nama":"Pengembangan Aplikasi Web","sks":3,"id":1},{"kode":"IF25-22017","nama":"Pengembangan Aplikasi Mobile","sks":3,"id":2},{"kode":"IF25-21012","nama":"Basis Data","sks":3,"id":3},{"kode":"IF25-21020","nama":"Jaringan Komputer","sks":3,"id":4},{"kode":"IF25-21030","nama":"Kecerdasan Buatan","sks":3,"id":7}]
+
+=== GET /matkul/IF25-22014 ===
+HTTP 200
+{"kode":"IF25-22014","nama":"Pengembangan Aplikasi Web","sks":3,"id":1}
+
+=== GET /matkul/IF25-99999 (harus 404) ===
+HTTP 404
+{"detail":"Mata kuliah tidak ditemukan"}
+
+=== POST /matkul (baru, harus 201) ===
+HTTP 201
+{"kode":"IF25-21031","nama":"Pemrograman Jaringan","sks":3,"id":8}
+
+=== POST /matkul (duplikat, harus 409) ===
+HTTP 409
+{"detail":"Mata kuliah IF25-21031 sudah ada"}
+
+=== POST /matkul (tidak valid, harus 422) ===
+HTTP 422
+{"detail":[{"type":"string_pattern_mismatch","loc":["body","kode"],"msg":"String should match pattern '^IF\\d{2}-\\d{5}$'","input":"XX","ctx":{"pattern":"^IF\\d{2}-\\d{5}$"}},{"type":"less_than_equal","loc":["body","sks"],"msg":"Input should be less than or equal to 6","input":9,"ctx":{"le":6}}]}
+
