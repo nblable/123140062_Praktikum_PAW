@@ -1,6 +1,6 @@
 # Jawaban Praktikum P11 - Kerangka Kerja FastAPI
 
-Nama: Naufal (NIM 123140062)
+Nama: Nabila Ramadhani Mujahidin (NIM 123140062)
 Mata kuliah: IF25-22014 Pengembangan Aplikasi Web
 Repository: https://github.com/nblable/123140062_Praktikum_PAW
 
@@ -160,10 +160,10 @@ def halo(nama: str):
     return {"pesan": f"Halo, {nama}"}
 ```
 
-`GET /halo/Naufal` -> HTTP 200:
+`GET /halo/Nabila` -> HTTP 200:
 
 ```json
-{"pesan": "Halo, Naufal"}
+{"pesan": "Halo, Nabila"}
 ```
 
 ---
@@ -277,7 +277,7 @@ Uji langsung dengan server berjalan:
 | GET /matkul?sks=tiga | 422, `loc ["query","sks"]` |
 | GET /matkul/IF25-21099 | 200 |
 | GET /matkul/IF00-00000 | 404 |
-| GET /halo/Naufal | 200, `{"pesan":"Halo, Naufal"}` |
+| GET /halo/Nabila | 200, `{"pesan":"Halo, Nabila"}` |
 | POST valid | 201 |
 | POST kode duplikat | 409 |
 | POST kode salah / nama pendek / SKS 0 / SKS 9 | 422 |

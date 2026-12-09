@@ -71,9 +71,9 @@ def test_detail_matkul_tidak_ditemukan():
 
 
 def test_halo_nama():
-    res = client.get("/halo/Naufal")
+    res = client.get("/halo/Nabila")
     assert res.status_code == 200
-    assert res.json() == {"pesan": "Halo, Naufal"}
+    assert res.json() == {"pesan": "Halo, Nabila"}
 
 
 def test_tambah_matkul_201():
