@@ -1,0 +1,16 @@
+=== GET sebelum isi deskripsi ===
+HTTP 200
+{"kode":"IF25-21031","nama":"Pemrograman Jaringan","sks":3,"deskripsi":null,"id":8}
+
+=== POST dengan deskripsi ===
+HTTP 201
+{"kode":"IF25-21032","nama":"Sistem Operasi","sks":3,"deskripsi":"Mata kuliah tentang proses, memori, dan penjadwalan.","id":9}
+
+=== GET sesudah POST ===
+HTTP 200
+{"kode":"IF25-21032","nama":"Sistem Operasi","sks":3,"deskripsi":"Mata kuliah tentang proses, memori, dan penjadwalan.","id":9}
+
+=== PUT mengisi deskripsi ===
+HTTP 200
+{"kode":"IF25-21031","nama":"Pemrograman Jaringan","sks":3,"deskripsi":"Socket, TCP/IP, dan pemrograman klien-server.","id":8}
+

@@ -1,0 +1,13 @@
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.plugins] setting up autogenerate plugin alembic.autogenerate.schemas
+INFO  [alembic.runtime.plugins] setting up autogenerate plugin alembic.autogenerate.tables
+INFO  [alembic.runtime.plugins] setting up autogenerate plugin alembic.autogenerate.types
+INFO  [alembic.runtime.plugins] setting up autogenerate plugin alembic.autogenerate.constraints
+INFO  [alembic.runtime.plugins] setting up autogenerate plugin alembic.autogenerate.defaults
+INFO  [alembic.runtime.plugins] setting up autogenerate plugin alembic.autogenerate.comments
+INFO  [alembic.ddl.postgresql] Detected sequence named 'mahasiswa_id_seq' as owned by integer column 'mahasiswa(id)', assuming SERIAL and omitting
+INFO  [alembic.ddl.postgresql] Detected sequence named 'matkul_id_seq' as owned by integer column 'matkul(id)', assuming SERIAL and omitting
+INFO  [alembic.autogenerate.compare.tables] Detected added column 'matkul.deskripsi'
+Creating directory D:\SEMESTER 7\PAW\123140062_Praktikum_PAW\123140062_Praktikum_PAW\02 Hands-on\P12 - PostgreSQL - Hands-on\starter\alembic\versions ...  done
+Generating D:\SEMESTER 7\PAW\123140062_Praktikum_PAW\123140062_Praktikum_PAW\02 Hands-on\P12 - PostgreSQL - Hands-on\starter\alembic\versions\00a3d5b9d176_tambah_kolom_deskripsi_ke_tabel_matkul.py ...  done

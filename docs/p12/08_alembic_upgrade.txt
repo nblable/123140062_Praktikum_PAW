@@ -1,0 +1,27 @@
+=== alembic upgrade head ===
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> 00a3d5b9d176, tambah kolom deskripsi ke tabel matkul
+=== struktur kolom matkul ===
+                                     Table "public.matkul"
+  Column   |         Type          | Collation | Nullable |              Default               
+-----------+-----------------------+-----------+----------+------------------------------------
+ id        | integer               |           | not null | nextval('matkul_id_seq'::regclass)
+ kode      | character varying(12) |           | not null | 
+ nama      | text                  |           | not null | 
+ sks       | integer               |           | not null | 
+ deskripsi | text                  |           |          | 
+Indexes:
+    "matkul_pkey" PRIMARY KEY, btree (id)
+    "matkul_kode_key" UNIQUE CONSTRAINT, btree (kode)
+Check constraints:
+    "matkul_sks_check" CHECK (sks >= 1 AND sks <= 6)
+Referenced by:
+    TABLE "krs" CONSTRAINT "krs_matkul_id_fkey" FOREIGN KEY (matkul_id) REFERENCES matkul(id)
+
+=== versi alembic ===
+ version_num  
+--------------
+ 00a3d5b9d176
+(1 row)
+
